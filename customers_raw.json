@@ -1,0 +1,802 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Customer_1",
+    "email": "customer1@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-01-01 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C002",
+    "name": "Customer_2",
+    "email": "customer2@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-01-02 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C003",
+    "name": "Customer_3",
+    "email": "customer3@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-01-03 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C004",
+    "name": "Customer_4",
+    "email": "customer4@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-01-04 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C005",
+    "name": "Customer_5",
+    "email": "customer5@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-01-05 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C006",
+    "name": "Customer_6",
+    "email": "customer6@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-01-06 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C007",
+    "name": "Customer_7",
+    "email": "customer7@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-01-07 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C008",
+    "name": "Customer_8",
+    "email": "customer8@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-01-08 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C009",
+    "name": "Customer_9",
+    "email": "customer9@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-01-09 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C010",
+    "name": "Customer_10",
+    "email": "customer10@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-01-10 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C011",
+    "name": "Customer_11",
+    "email": "customer11@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-01-11 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C012",
+    "name": "Customer_12",
+    "email": "customer12@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-01-12 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C013",
+    "name": "Customer_13",
+    "email": "customer13@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-01-13 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C014",
+    "name": "Customer_14",
+    "email": "customer14@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-01-14 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C015",
+    "name": "Customer_15",
+    "email": "customer15@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-01-15 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C016",
+    "name": "Customer_16",
+    "email": "customer16@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-01-16 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C017",
+    "name": "Customer_17",
+    "email": "customer17@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-01-17 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C018",
+    "name": "Customer_18",
+    "email": "customer18@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-01-18 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C019",
+    "name": "Customer_19",
+    "email": "customer19@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-01-19 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C020",
+    "name": "Customer_20",
+    "email": "customer20@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-01-20 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C021",
+    "name": "Customer_21",
+    "email": "customer21@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-01-21 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C022",
+    "name": "Customer_22",
+    "email": "customer22@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-01-22 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C023",
+    "name": "Customer_23",
+    "email": "customer23@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-01-23 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C024",
+    "name": "Customer_24",
+    "email": "customer24@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-01-24 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C025",
+    "name": "Customer_25",
+    "email": "customer25@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-01-25 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C026",
+    "name": "Customer_26",
+    "email": "customer26@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-01-26 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C027",
+    "name": "Customer_27",
+    "email": "customer27@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-01-27 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C028",
+    "name": "Customer_28",
+    "email": "customer28@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-01-28 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C029",
+    "name": "Customer_29",
+    "email": "customer29@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-01-29 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C030",
+    "name": "Customer_30",
+    "email": "customer30@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-01-30 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C031",
+    "name": "Customer_31",
+    "email": "customer31@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-01-31 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C032",
+    "name": "Customer_32",
+    "email": "customer32@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-02-01 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C033",
+    "name": "Customer_33",
+    "email": "customer33@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-02 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C034",
+    "name": "Customer_34",
+    "email": "customer34@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-03 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C035",
+    "name": "Customer_35",
+    "email": "customer35@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-02-04 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C036",
+    "name": "Customer_36",
+    "email": "customer36@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-02-05 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C037",
+    "name": "Customer_37",
+    "email": "customer37@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-06 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C038",
+    "name": "Customer_38",
+    "email": "customer38@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-07 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C039",
+    "name": "Customer_39",
+    "email": "customer39@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-08 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C040",
+    "name": "Customer_40",
+    "email": "customer40@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-02-09 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C041",
+    "name": "Customer_41",
+    "email": "customer41@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-02-10 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C042",
+    "name": "Customer_42",
+    "email": "customer42@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-11 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C043",
+    "name": "Customer_43",
+    "email": "customer43@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-12 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C044",
+    "name": "Customer_44",
+    "email": "customer44@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-02-13 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C045",
+    "name": "Customer_45",
+    "email": "customer45@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-02-14 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C046",
+    "name": "Customer_46",
+    "email": "customer46@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-02-15 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C047",
+    "name": "Customer_47",
+    "email": "customer47@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-02-16 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C048",
+    "name": "Customer_48",
+    "email": "customer48@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-02-17 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C049",
+    "name": "Customer_49",
+    "email": "customer49@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-18 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C050",
+    "name": "Customer_50",
+    "email": "customer50@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-02-19 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C051",
+    "name": "Customer_51",
+    "email": "customer51@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-02-20 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C052",
+    "name": "Customer_52",
+    "email": "customer52@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-02-21 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C053",
+    "name": "Customer_53",
+    "email": "customer53@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-02-22 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C054",
+    "name": "Customer_54",
+    "email": "customer54@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-02-23 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C055",
+    "name": "Customer_55",
+    "email": "customer55@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-02-24 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C056",
+    "name": "Customer_56",
+    "email": "customer56@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-25 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C057",
+    "name": "Customer_57",
+    "email": "customer57@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-26 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C058",
+    "name": "Customer_58",
+    "email": "customer58@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-27 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C059",
+    "name": "Customer_59",
+    "email": "customer59@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-28 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C060",
+    "name": "Customer_60",
+    "email": "customer60@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-02-29 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C061",
+    "name": "Customer_61",
+    "email": "customer61@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-03-01 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C062",
+    "name": "Customer_62",
+    "email": "customer62@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-03-02 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C063",
+    "name": "Customer_63",
+    "email": "customer63@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-03-03 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C064",
+    "name": "Customer_64",
+    "email": "customer64@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-03-04 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C065",
+    "name": "Customer_65",
+    "email": "customer65@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-03-05 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C066",
+    "name": "Customer_66",
+    "email": "customer66@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-03-06 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C067",
+    "name": "Customer_67",
+    "email": "customer67@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-03-07 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C068",
+    "name": "Customer_68",
+    "email": "customer68@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-03-08 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C069",
+    "name": "Customer_69",
+    "email": "customer69@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-03-09 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C070",
+    "name": "Customer_70",
+    "email": "customer70@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-03-10 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C071",
+    "name": "Customer_71",
+    "email": "customer71@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-03-11 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C072",
+    "name": "Customer_72",
+    "email": "customer72@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-03-12 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C073",
+    "name": "Customer_73",
+    "email": "customer73@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-03-13 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C074",
+    "name": "Customer_74",
+    "email": "customer74@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-03-14 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C075",
+    "name": "Customer_75",
+    "email": "customer75@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-03-15 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C076",
+    "name": "Customer_76",
+    "email": "customer76@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-03-16 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C077",
+    "name": "Customer_77",
+    "email": "customer77@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-03-17 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C078",
+    "name": "Customer_78",
+    "email": "customer78@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-03-18 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C079",
+    "name": "Customer_79",
+    "email": "customer79@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-03-19 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C080",
+    "name": "Customer_80",
+    "email": "customer80@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-03-20 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C081",
+    "name": "Customer_81",
+    "email": "customer81@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-03-21 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C082",
+    "name": "Customer_82",
+    "email": "customer82@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-03-22 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C083",
+    "name": "Customer_83",
+    "email": "customer83@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-03-23 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C084",
+    "name": "Customer_84",
+    "email": "customer84@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-03-24 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C085",
+    "name": "Customer_85",
+    "email": "customer85@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-03-25 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C086",
+    "name": "Customer_86",
+    "email": "customer86@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-03-26 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C087",
+    "name": "Customer_87",
+    "email": "customer87@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-03-27 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C088",
+    "name": "Customer_88",
+    "email": "customer88@gmail.com",
+    "city": "Delhi",
+    "signup_date": "2024-03-28 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C089",
+    "name": "Customer_89",
+    "email": "customer89@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-03-29 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C090",
+    "name": "Customer_90",
+    "email": "customer90@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-03-30 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C091",
+    "name": "Customer_91",
+    "email": "customer91@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-03-31 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C092",
+    "name": "Customer_92",
+    "email": "customer92@gmail.com",
+    "city": "Chennai",
+    "signup_date": "2024-04-01 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C093",
+    "name": "Customer_93",
+    "email": "customer93@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-04-02 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C094",
+    "name": "Customer_94",
+    "email": "customer94@gmail.com",
+    "city": "Mumbai",
+    "signup_date": "2024-04-03 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C095",
+    "name": "Customer_95",
+    "email": "customer95@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-04-04 00:00:00",
+    "is_active": true
+  },
+  {
+    "customer_id": "C096",
+    "name": "Customer_96",
+    "email": "customer96@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-04-05 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C097",
+    "name": "Customer_97",
+    "email": "customer97@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-04-06 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C098",
+    "name": "Customer_98",
+    "email": "customer98@gmail.com",
+    "city": "Hyderabad",
+    "signup_date": "2024-04-07 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C099",
+    "name": "Customer_99",
+    "email": "customer99@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-04-08 00:00:00",
+    "is_active": false
+  },
+  {
+    "customer_id": "C100",
+    "name": "Customer_100",
+    "email": "customer100@gmail.com",
+    "city": "Bangalore",
+    "signup_date": "2024-04-09 00:00:00",
+    "is_active": false
+  }
+]
